@@ -14,6 +14,8 @@
 | 扩展 | 调用工具（联网、查天气…） | [05-让助手使用工具](docs/05-让助手使用工具.md) |
 | 优化 | 省钱、更快、更稳 | [06-成本优化与提示缓存](docs/06-成本优化与提示缓存.md) |
 
+> 🚀 想直接跑一个**能查真实天气**的助手？见 [examples/weather_assistant.py](examples/weather_assistant.py)（天气数据来自免费的 Open-Meteo，无需额外 Key）。
+
 ## 快速开始
 
 ```bash
@@ -40,6 +42,8 @@ python docs/02-第一个助手.md   # 或把示例代码拷到 .py 文件里运�
 ```
 personal-ai/
 ├── README.md                     # 本文件：总览与快速开始
+├── examples/
+│   └── weather_assistant.py      # 可运行的天气助手 demo（真实天气数据）
 └── docs/
     ├── 01-环境准备.md            # 获取 API Key、安装 SDK、配置环境变量
     ├── 02-第一个助手.md          # 最小可运行的单轮对话
